@@ -16,7 +16,7 @@ void student_Dload()
         {
                 NODE *new=(NODE *)malloc(sizeof(NODE));
                 new->roll=roll;
-                if(roll >= next_roll)
+		if(roll >= next_roll)
                 {
                         next_roll = roll + 1;
                 }
