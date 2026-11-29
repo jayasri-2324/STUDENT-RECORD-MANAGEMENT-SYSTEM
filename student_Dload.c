@@ -16,6 +16,10 @@ void student_Dload()
         {
                 NODE *new=(NODE *)malloc(sizeof(NODE));
                 new->roll=roll;
+                if(roll >= next_roll)
+                {
+                        next_roll = roll + 1;
+                }
                 strcpy(new->name,name);
                 new->percentage=percentage;
 
