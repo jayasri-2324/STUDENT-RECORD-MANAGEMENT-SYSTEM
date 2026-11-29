@@ -4,6 +4,16 @@ NODE *hptr=NULL;
 int next_roll = 1;
 int main()
 {
+        FILE *fp = fopen("roll.dat", "r");
+
+        if(fp != NULL)
+        {
+                if(fscanf(fp, "%d", &next_roll) != 1)
+                        next_roll = 1;
+
+                fclose(fp);
+        }
+
         student_Dload();
         while(1)
         {
