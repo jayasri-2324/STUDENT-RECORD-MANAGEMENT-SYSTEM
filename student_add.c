@@ -2,23 +2,7 @@
 
 int roll_no()
 {
-    int roll = 01;
-    NODE *T;
-    while(1)
-    {
-        T = hptr;
-        while(T != NULL)
-        {
-            if(T->roll == roll)
-            {
-                roll++;
-                break;
-            }
-            T = T->next;
-        }
-        if(T == NULL)
-            return roll;
-    }
+    return next_roll++;
 }
 
 void student_add()
