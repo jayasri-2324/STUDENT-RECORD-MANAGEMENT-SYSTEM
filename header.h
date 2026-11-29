@@ -12,7 +12,7 @@ typedef struct student
 }NODE;
 
 extern NODE *hptr ;
-
+extern int next_roll;
 
 void Index_fn();
 void student_Dload();
