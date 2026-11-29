@@ -1,8 +1,17 @@
 #include"header.h"
-
 int roll_no()
 {
-    return next_roll++;
+    int roll = next_roll++;
+
+    FILE *fp = fopen("roll.dat", "w");
+
+    if(fp != NULL)
+    {
+        fprintf(fp, "%d", next_roll);
+        fclose(fp);
+    }
+
+    return roll;
 }
 
 void student_add()
