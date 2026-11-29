@@ -1,6 +1,7 @@
 #include"header.h"
 
 NODE *hptr=NULL;
+int next_roll = 1;
 int main()
 {
         student_Dload();
